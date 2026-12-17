@@ -1,4 +1,5 @@
 # TileBac | Automated quantification of bacterial cell envelope integrity
+*Authors: Anurag Singh, Deepali Pawade, Mini Singh, Pooja Halannavar*
 
 **Microscopy Hackathon 3 · Challenge 1.19**
 
