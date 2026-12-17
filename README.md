@@ -57,4 +57,4 @@ The raw detector recovered most injected OM omissions. Contrast filtering remove
 
 ### Other explored approach
 
-We also implemented the [MembraneTrust AI](https://github.com/anurasingh0909-coder/MembraneTrust-AI) approach, which projects YOLOv11 mask pixels onto a membrane contour traced by U-Net. Measuring the length and location of arcs without corresponding YOLOv11 pixels helps identify regions where the two models disagree and guides expert review. However, errors in the U-Net reference contour can create apparent gaps or distort gap length estimates.
+We reviewed a method that projects YOLOv11 mask pixels onto a U-Net membrane contour to locate regions where the models disagree. Errors in the reference contour can create apparent gaps or distort length estimates. We did not use this method to generate the reported results. The [TileBac-Unet folder](./TileBac-Unet/) contains a copy of the code from the [MembraneTrust AI repository](https://github.com/anurasingh0909-coder/MembraneTrust-AI), created by our teammate [@anurasingh0909-coder](https://github.com/anurasingh0909-coder).
